@@ -3,6 +3,10 @@
 
 <p align="center"><b>Tecnologia que conecta. Suporte que resolve.</b></p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/robsonbfreire"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+</p>
+
 ---
 
 ### 🧑‍💻 Sobre mim
@@ -61,7 +65,3 @@
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=brf-robson&show_icons=true&theme=tokyonight&hide_border=true&locale=pt-br" />
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=brf-robson&layout=compact&theme=tokyonight&hide_border=true&locale=pt-br" />
 </p>
-
-### 📫 Contato
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/robsonbfreire)
