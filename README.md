@@ -4,7 +4,7 @@
 <p align="center"><b>Tecnologia que conecta. Suporte que resolve.</b></p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/robsonbfreire"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.linkedin.com/in/robsonbfreire"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=data:image/svg%2bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGcgZmlsbD0id2hpdGUiPjxjaXJjbGUgY3g9IjUiIGN5PSI1IiByPSIyLjIiLz48cmVjdCB4PSIzIiB5PSI5IiB3aWR0aD0iNCIgaGVpZ2h0PSIxMiIvPjxwYXRoIGQ9Ik0xMCA5aDMuOHYxLjhjLjYtMS4xIDItMi4xIDQuMS0yLjEgNCAwIDQuNiAyLjYgNC42IDZWMjFoLTR2LTUuNmMwLTEuNCAwLTMuMS0xLjktMy4xcy0yLjIgMS41LTIuMiAzVjIxSDEweiIvPjwvZz48L3N2Zz4%3D" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/robsonnfr"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 </p>
 
